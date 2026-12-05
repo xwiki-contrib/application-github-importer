@@ -25,7 +25,7 @@
     <parent>
         <groupId>org.xwiki.contrib.github-importer</groupId>
         <artifactId>github-importer-test</artifactId>
-        <version>1.7-SNAPSHOT</version>
+        <version>12.4</version>
     </parent>
     <artifactId>github-importer-test-docker</artifactId>
     <name>GitHub Importer - Tests - Functional Tests</name>
